@@ -1,0 +1,6 @@
+{
+  "name": "Luma AOD",
+  "description": "Precision Always On Display overlay with AMOLED dimming, 60-second anti-burn-in pixel shifting, strict notification privacy, and real-time thermal protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

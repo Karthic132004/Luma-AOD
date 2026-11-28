@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">Luma AOD</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_controls">Controls</string>
+    <string name="nav_safety">Safety</string>
+
+    <string name="aod_status_active">Overlay Armed</string>
+    <string name="aod_status_standby">Standby</string>
+    <string name="aod_status_thermal_suspended">Thermal Suspended</string>
+    <string name="aod_launch_preview">Enter Lock Screen AOD</string>
+    <string name="aod_toggle_master">Master AOD Overlay</string>
+    <string name="aod_notification_channel_name">Luma AOD Overlay Service</string>
+    <string name="aod_notification_channel_desc">Keeps the dimmed AMOLED Always On Display overlay ready when your screen locks.</string>
+    <string name="aod_notification_title">Luma AOD Active</string>
+    <string name="aod_notification_body">Burn-in pixel shift &amp; thermal guard standing by.</string>
+    <string name="aod_notification_thermal_title">Luma AOD Suspended (Thermal Guard)</string>
+    <string name="aod_notification_thermal_body">Device temperature exceeded threshold. Tap to inspect safety controls.</string>
+
+    <string name="dimming_opacity_label">AMOLED Dimming Veil</string>
+    <string name="luminance_label">Clock Luminance</string>
+    <string name="oled_efficiency_label">OLED Pixel-Off Savings</string>
+    <string name="shift_trigger_now">Shift Now</string>
+
+    <string name="perm_overlay_title">System Overlay Permission</string>
+    <string name="perm_overlay_desc">Required to render the dimmed #000000 AOD layer smoothly above the lock screen.</string>
+    <string name="perm_notif_title">Notification Privacy Mirror</string>
+    <string name="perm_notif_desc">Reads active notifications strictly for app icon &amp; app name. Message content is never accessed.</string>
+    <string name="perm_post_notif_title">Service Status Notification</string>
+    <string name="perm_post_notif_desc">Allows the foreground service to stay resilient and deliver thermal alerts.</string>
+    <string name="perm_granted">Granted</string>
+    <string name="perm_grant_action">Grant</string>
+
+    <string name="touch_passthrough_title">Touch Pass-Through Unlock</string>
+    <string name="touch_passthrough_desc">Passes touch events through the overlay (FLAG_NOT_TOUCHABLE) so fingerprint &amp; swipe unlock work seamlessly.</string>
+    <string name="double_tap_wake_title">Double-Tap to Wake</string>
+    <string name="double_tap_wake_desc">Wake from full-screen AOD mode with a deliberate double-tap gesture.</string>
+    <string name="hardware_wake_title">Hardware Button Wake</string>
+    <string name="hardware_wake_desc">Allow Volume Up/Down keys to immediately exit AOD and wake the screen.</string>
+    <string name="format_24h_title">24-Hour Clock Format</string>
+    <string name="format_24h_desc">Display precision 24-hour time instead of 12-hour AM/PM.</string>
+    <string name="mirror_wallpaper_title">Lock Screen Wallpaper Mirroring</string>
+    <string name="mirror_wallpaper_desc">Mirror your lock screen backdrop behind the adjustable #000000 dimming veil.</string>
+    <string name="choose_wallpaper_action">Pick Custom Backdrop</string>
+    <string name="reset_wallpaper_action">Use Default</string>
+
+    <string name="privacy_lock_title">Strict Lock Screen Privacy</string>
+    <string name="privacy_lock_desc">Zero message titles, senders, or previews. Only monochrome application icon and app name are permitted on AOD.</string>
+
+    <string name="thermal_guard_title">Real-Time Thermal Guard</string>
+    <string name="thermal_threshold_label">Safety Cutoff Threshold</string>
+    <string name="thermal_auto_suspend_title">Auto-Suspend on Overheat</string>
+    <string name="thermal_auto_suspend_desc">Automatically disable AOD when device temperature breaches your safety cutoff.</string>
+    <string name="thermal_warning_banner_title">Thermal Threshold Exceeded</string>
+    <string name="thermal_warning_banner_desc">Display longevity protection engaged. Disable AOD or cool device before resuming.</string>
+    <string name="thermal_instant_off">Kill AOD Now</string>
+    <string name="thermal_instant_on">Resume AOD</string>
+    <string name="burn_in_title">60-Second Pixel-Shift Engine</string>
+    <string name="burn_in_desc">Shifts monochrome clock, date, battery, and badges along a 16-point anti-burn-in matrix every 60 seconds.</string>
+</resources>
